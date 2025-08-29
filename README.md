@@ -30,7 +30,7 @@ Source code is not included at this stage; only simulation data and optimization
 
 The animation below shows the antenna shape evolution during optimization:
 
-![Antenna Evolution](data/optimization_data/evolution.gif)
+![Antenna Evolution](https://github.com/Mikluki/thz-id-archive/blob/main/data/optimization/evolution.gif)
 
 ## Notes
 
